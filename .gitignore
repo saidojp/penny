@@ -1,0 +1,32 @@
+## .NET build output
+bin/
+obj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Test results
+[Tt]est[Rr]esult*/
+*.trx
+
+## Local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Secrets / local config
+*.pfx
+*.snk
+appsettings.*.local.json
