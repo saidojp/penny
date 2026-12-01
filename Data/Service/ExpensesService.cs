@@ -5,8 +5,8 @@ namespace penny.Data.Service
 {
     public class ExpensesService : IExpensesService
     {
-        private readonly AppContext _context;
-        public ExpensesService(AppContext context) 
+        private readonly AppDbContext _context;
+        public ExpensesService(AppDbContext context) 
         { 
             _context = context;
         }

@@ -11,7 +11,6 @@ namespace penny.Models
         public double Amount { get; set; }
         [Required]
         public string Category { get; set; } = null!;
-        [Required]
         public DateTime Date { get; set; } = DateTime.Now;
     }
 }

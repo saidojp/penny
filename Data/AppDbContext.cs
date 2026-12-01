@@ -2,9 +2,9 @@ using Microsoft.EntityFrameworkCore;
 
 namespace penny.Data;
 
-public class AppContext : DbContext
+public class AppDbContext : DbContext
 {
-    public AppContext(DbContextOptions<AppContext> options) : base(options){    }
+    public AppDbContext(DbContextOptions<AppDbContext> options) : base(options){    }
 
     public DbSet<penny.Models.Expense> Expenses { get; set; }
     

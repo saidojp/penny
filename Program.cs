@@ -1,15 +1,17 @@
 using Microsoft.EntityFrameworkCore;
-using AppContext = penny.Data.AppContext;
+using penny.Data;
+using penny.Data.Service;
 
 var builder = WebApplication.CreateBuilder(args);
 
+// Add services to the container.
 builder.Services.AddControllersWithViews();
-
-builder.Services.AddDbContext<AppContext>(options =>
+builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-var app = builder.Build();
+builder.Services.AddScoped<IExpensesService, ExpensesService>();
 
+var app = builder.Build();
 
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())

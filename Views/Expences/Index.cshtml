@@ -2,6 +2,8 @@
 
 <h2>My Expenses</h2>
 
+<a asp-action="Create" class="btn btn-primary mb-3">Add Expense</a>
+
 <div class="container">
     <table class="table table-bordered">
         <thead class="table-light">
@@ -36,7 +38,7 @@
 <script>
     const ctx = document.getElementById('myChart');
 
-    fetch('/Expenses/GetChart')
+    fetch('/Expences/GetChart')
         .then(response => response.json())
         .then(data => {
             new Chart(ctx, {
