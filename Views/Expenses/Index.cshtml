@@ -38,7 +38,7 @@
 <script>
     const ctx = document.getElementById('myChart');
 
-    fetch('/Expences/GetChart')
+    fetch('/Expenses/GetChart')
         .then(response => response.json())
         .then(data => {
             new Chart(ctx, {

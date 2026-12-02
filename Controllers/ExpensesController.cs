@@ -6,10 +6,10 @@ using Microsoft.EntityFrameworkCore;
 
 namespace penny.Controllers
 {
-    public class ExpencesController : Controller
+    public class ExpensesController : Controller
     {
         private readonly IExpensesService _expensesService;
-        public ExpencesController(IExpensesService expensesService)
+        public ExpensesController(IExpensesService expensesService)
         {
             _expensesService = expensesService;
         }
